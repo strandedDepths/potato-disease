@@ -2,7 +2,7 @@
 
 ## How to quickly run:
 1. run main.py (api/main.py)
-2. run npm run start (terminal) [if not working, run before : export NODE_OPTIONS=--openssl-legacy-provider]
+2. run cd frontend/ then npm run start (terminal) [  if not working, run before : export NODE_OPTIONS=--openssl-legacy-provider    ]
 3. (for tf-serving), launch tf-serving docker (command in api/main-tf-serving.py)
 
 ## Setup for Python:
